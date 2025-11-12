@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "limitlessCricketAccademy",
-    "slug": "limitlessCricketAccademy",
+    "slug": "limitlesscricketaccademy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.asitsingh18.limitlesscricketaccademy"
     },
     "web": {
       "output": "static",
@@ -43,6 +44,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c420b577-113a-401a-8e8b-dffb75d558c2"
+      }
+    },
+    "owner": "asitsingh18"
   }
 }
